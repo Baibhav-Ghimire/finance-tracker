@@ -1,8 +1,10 @@
+import React from 'react';
 import { render, screen } from '@testing-library/react';
 import App from './App';
 
-test('renders learn react link', () => {
+test('renders App and redirects to Login screen', () => {
   render(<App />);
-  const linkElement = screen.getByText(/learn react/i);
-  expect(linkElement).toBeInTheDocument();
+  expect(screen.getByText('Welcome Back')).toBeInTheDocument();
+  expect(screen.getByText('Sign in to your account to continue')).toBeInTheDocument();
 });
+
